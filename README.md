@@ -23,7 +23,7 @@ This is a text edition. The plates named in the printed book are not included. W
 
 ## Support this edition
 
-If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 9–10 of the Nights.
+If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps prepare the Supplemental Nights.
 
 If you want another public-domain book prepared the same way, with linked notes and EPUB and Kobo files, open an issue on this repository and name the book.
 
