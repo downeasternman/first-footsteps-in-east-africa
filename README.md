@@ -2,22 +2,30 @@
 
 ![Cover of First Footsteps in East Africa](cover.jpg)
 
-Richard Francis Burton’s *First Footsteps in East Africa; or, An Exploration of Harar*, the 1856 account of his journey to the city of Harar. Burton’s notes are linked to the passages they explain.
+Richard Francis Burton’s First Footsteps in East Africa is the 1856 account of his journey to Harar. His notes are linked to the passages they explain.
 
-The printed book carries a heavy apparatus of notes on language, custom, and geography. In these files a note number opens the note, and the note returns to the sentence.
+## Download
 
-## Files
+- [EPUB](https://github.com/downeasternman/first-footsteps-in-east-africa/releases/download/v1.0.0/First-Footsteps-in-East-Africa.epub) for phones, computers, and most reading apps.
+- [Kobo edition](https://github.com/downeasternman/first-footsteps-in-east-africa/releases/download/v1.0.0/First-Footsteps-in-East-Africa.kepub.epub). Copy this `.kepub.epub` file onto a Kobo.
 
-- `First-Footsteps-in-East-Africa.epub` — standard EPUB, for phones, computers, and most reading apps.
-- `First-Footsteps-in-East-Africa.kepub.epub` — Kobo edition. Copy this file onto a Kobo. The `.kepub.epub` name is the form the Kobo reads as a KEPUB.
-
-Both files carry the cover above.
+The same files are in this repository. Click a note number to open the note, then use the return mark to go back to the sentence.
 
 ## What is in the book
 
 The book follows the expedition from the Somali coast to Harar and back. It includes the preface, the chapters of the journey, the postscript, and the appendices, among them Lieutenant Speke’s diary of his attempt to reach the Wady Nogal.
 
 This is a text edition. The plates named in the printed book are not included. Where the source kept an illustration caption, the caption remains.
+
+## All Burton editions
+
+- [Burton editions catalog](https://downeasternman.github.io/burton-editions/)
+
+## Support this edition
+
+If this book is useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 8–10 of the Nights and prepare the Pilgrimage as two volumes.
+
+If you want another public-domain book prepared the same way, with linked notes and EPUB and Kobo files, open an issue on this repository and name the book.
 
 ## Rights
 
